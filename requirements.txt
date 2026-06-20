@@ -1,0 +1,28 @@
+# PyQt5 - GUI framework
+PyQt5==5.15.9
+PyQt5-sip==12.13.0
+
+# Data manipulation & I/O
+pandas==2.1.0
+openpyxl==3.1.2
+python-dateutil==2.8.8
+
+# GPU acceleration (CUDA)
+cupy-cuda12x==13.2.0
+numba==0.58.1
+
+# Core dependencies
+numpy==1.24.3
+
+# JSON handling
+json5==0.9.14
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Logging & debugging
+colorama==0.4.6
+
+# Optional: performance monitoring
+psutil==5.9.5
